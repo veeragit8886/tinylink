@@ -50,7 +50,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             </div>
             <div className="flex items-center">
               <a
-                href="https://github.com" 
+                href="https://github.com/veeragit8886/tinylink" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="p-2 text-slate-400 hover:text-slate-500 transition-colors"
